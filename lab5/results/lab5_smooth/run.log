@@ -1,0 +1,19 @@
+processed 100/1385
+processed 200/1385
+processed 300/1385
+processed 400/1385
+processed 500/1385
+processed 600/1385
+processed 700/1385
+processed 800/1385
+processed 900/1385
+processed 1000/1385
+processed 1100/1385
+processed 1200/1385
+processed 1300/1385
+SIFT samples=1385 keypoints1=147.776 keypoints2=147.931 matches=147.776 good=92.6404 inliers=80.5921 inlier_ratio=0.863027 ms=284.564
+SURF samples=1385 keypoints1=475.874 keypoints2=476.324 matches=475.874 good=298.636 inliers=259.445 inlier_ratio=0.872687 ms=310.944
+ORB samples=1385 keypoints1=618.048 keypoints2=618.64 matches=618.048 good=350.399 inliers=316.495 inlier_ratio=0.901126 ms=24.1014
+FAST_BRIEF samples=1385 keypoints1=298.968 keypoints2=299.291 matches=298.968 good=209.892 inliers=193.884 inlier_ratio=0.920867 ms=4.74127
+LK samples=1385 matches=70.6253 good=58.6245 inliers=55.9697 ratio=0.948515
+LAB5_BENCHMARK_COMPLETE 1385

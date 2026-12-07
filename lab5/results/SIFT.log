@@ -1,0 +1,13 @@
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
+Error in XmlRpcDispatch::work: couldn't find source iterator
+[31m[ERROR] [1796622775.340497510]: [setParam] Failed to contact master at [127.0.0.1:11315].  Retrying...[0m
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
+Error in XmlRpcDispatch::work: couldn't find source iterator
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
+Error in XmlRpcDispatch::work: couldn't find source iterator
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
+Error in XmlRpcDispatch::work: couldn't find source iterator
+Error in XmlRpcClient::writeRequest: write error (Connection refused).
+Error in XmlRpcDispatch::work: couldn't find source iterator
+[0m[INFO] [1796622775.599639804]: Connected to master at [127.0.0.1:11315][0m
+samples=9 keypoints1=170.333 keypoints2=169.778 matches=170.333 good=122.889 inliers=118.889 inlier_ratio=0.967347 ms=190.714

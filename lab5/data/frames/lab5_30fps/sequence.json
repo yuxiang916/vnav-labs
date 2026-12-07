@@ -1,0 +1,11 @@
+{
+  "source": "LAB5\\资料\\数据\\30fps_424x240_2018-10-01-18-35-06",
+  "topic": "/camera/color/image_raw",
+  "frames": 1584,
+  "duration_s": 59.711876976,
+  "resolution_wh": [
+    424,
+    240
+  ],
+  "encoding": "rgb8"
+}

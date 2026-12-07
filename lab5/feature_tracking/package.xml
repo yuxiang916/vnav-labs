@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>lab_5</name><version>0.0.1</version>
+  <description>VNAV feature matching and Harris-LK tracking.</description>
+  <maintainer email="346960974+yuxiang916@users.noreply.github.com">邵宇翔</maintainer>
+  <license>MIT</license><buildtool_depend>catkin</buildtool_depend>
+  <depend>roscpp</depend><depend>sensor_msgs</depend>
+  <exec_depend>rosbag</exec_depend>
+</package>

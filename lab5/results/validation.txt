@@ -1,0 +1,4 @@
+Recorded dataset frames: 10
+SIFT pairs: 9
+Harris-LK pairs: 9
+ROS_TOPIC_CHECK_PASS

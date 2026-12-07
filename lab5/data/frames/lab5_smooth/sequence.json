@@ -1,0 +1,11 @@
+{
+  "source": "LAB5\\资料\\数据\\vnav-lab5-smooth-trajectory",
+  "topic": "/tesse/left_cam/rgb/image_raw",
+  "frames": 1386,
+  "duration_s": 69.419999999,
+  "resolution_wh": [
+    720,
+    480
+  ],
+  "encoding": "rgb8"
+}

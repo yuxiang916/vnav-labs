@@ -1,4 +1,4 @@
-# VNAV LAB0–4
+# VNAV 实验
 
 | 实验 | 代码与运行说明 | 报告 |
 | --- | --- | --- |
@@ -8,6 +8,7 @@
 | LAB2 ROS 与坐标变换 | [lab2](lab2/) | [实验报告](reports/LAB2_实验报告.pdf) |
 | LAB3 三维轨迹跟踪 | [lab3](lab3/) | [实验报告](reports/LAB3_实验报告.pdf) |
 | LAB4 轨迹规划与竞速 | [lab4](lab4/) | [实验报告](reports/LAB4_实验报告.pdf) |
+| LAB5 投影几何与特征跟踪 | [lab5](lab5/) | [实验报告](reports/LAB5_实验报告.pdf) |
 
 论文译文放在 [translations](translations/)，飞行视频放在 [videos](videos/)。LAB4 视频为 10 倍速。
 
