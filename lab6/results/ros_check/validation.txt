@@ -1,0 +1,5 @@
+method=0 synchronized_pairs=19 successful_poses=19
+method=1 synchronized_pairs=19 successful_poses=19
+method=2 synchronized_pairs=19 successful_poses=19
+method=3 synchronized_pairs=19 successful_poses=19
+ROS_RGBD_TOPIC_CHECK_PASS

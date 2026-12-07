@@ -1,0 +1,15 @@
+<launch>
+  <arg name="path_to_dataset" default="$(env HOME)/newlabs/data/office_ros1.bag"/>
+  <arg name="pose_estimator" default="0"/>
+  <arg name="rate" default="0.15"/>
+  <arg name="visualize" default="false"/>
+  <node name="pose_estimation" pkg="lab_6" type="pose_estimation" output="screen">
+    <param name="pose_estimator" value="$(arg pose_estimator)"/>
+    <remap from="/ground_truth_pose" to="/tesse/odom"/>
+    <remap from="/rgb_images_topic" to="/tesse/left_cam/rgb/image_raw"/>
+    <remap from="/depth_images_topic" to="/tesse/depth_cam/mono/image_raw"/>
+    <remap from="/camera_info" to="/tesse/left_cam/camera_info"/>
+  </node>
+  <node name="viz" pkg="rviz" type="rviz" args="-d $(find lab_6)/rviz/office.rviz" if="$(arg visualize)"/>
+  <node name="dataset" pkg="rosbag" type="play" args="--clock --delay=2 -r $(arg rate) $(arg path_to_dataset)" output="screen"/>
+</launch>

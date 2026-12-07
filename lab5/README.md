@@ -8,7 +8,7 @@
 | 424×240 序列 | 1584 | 1583 | 424×240 |
 | 平滑航迹 | 1386 | 1385 | 720×480 |
 
-依赖与 C++ 编译命令见 [feature_tracking/README.md](feature_tracking/README.md)。Python 数据处理需要 `rosbags==0.11.9`、NumPy、OpenCV、Matplotlib。原始数据从[课程实验页](https://vnav.mit.edu/labs/lab5/exercises.html)的数据链接下载；大体积 ROS 数据包及全部帧图像不放进 Git。
+依赖与 C++ 编译命令见 [feature_tracking/README.md](feature_tracking/README.md)。OpenCV 的源码构建配置保存在 `tools/build_dependencies.sh`，先安装 build-essential、cmake、curl、libjpeg-dev、libpng-dev、libtiff-dev。Python 数据处理需要 `rosbags==0.11.9`、NumPy、OpenCV、Matplotlib。原始数据从[课程实验页](https://vnav.mit.edu/labs/lab5/exercises.html)的数据链接下载；大体积 ROS 数据包及全部帧图像不放进 Git。
 
 在仓库根目录执行：
 

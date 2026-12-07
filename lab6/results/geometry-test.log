@@ -1,0 +1,5 @@
+0 valid=1 inliers=81 translation_error=0.0858521 rotation_deg=0.175893
+1 valid=1 inliers=81 translation_error=0.0854144 rotation_deg=0.160838
+2 valid=1 inliers=81 translation_error=0.0358337 rotation_deg=0
+3 valid=1 inliers=80 translation_error=0.00118104 rotation_deg=0.0108948
+GEOMETRY_TEST_PASS_WITH_20_PERCENT_OUTLIERS_AND_4MM_DEPTH_NOISE

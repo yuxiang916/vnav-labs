@@ -1,0 +1,213 @@
+{
+  "pairs": 3889,
+  "methods": {
+    "0": {
+      "label": "5-point",
+      "pairs": 3889,
+      "successful": 3889,
+      "failed": 0,
+      "success_rate": 1.0,
+      "mean_matches": 326.94163023913603,
+      "median_inliers": 312.0,
+      "translation_error": {
+        "count": 3889,
+        "mean": 0.8483043123849192,
+        "median": 0.868720417784,
+        "p95": 1.7454186056679997,
+        "max": 1.99881686923,
+        "rmse": 0.9701901670792392
+      },
+      "rotation_chordal": {
+        "count": 3889,
+        "mean": 0.017119796558239742,
+        "median": 0.0155617338408,
+        "p95": 0.03445605318042,
+        "max": 0.10939467965,
+        "rmse": 0.019544909426935892
+      },
+      "rotation_degrees": {
+        "count": 3889,
+        "mean": 0.6936047073043773,
+        "median": 0.630474910677,
+        "p95": 1.3959951387379999,
+        "max": 4.43314740052,
+        "rmse": 0.7918648048727382
+      },
+      "compute_ms": {
+        "count": 3889,
+        "mean": 14.273448683723322,
+        "median": 9.106887,
+        "p95": 37.7979868,
+        "max": 2204.550785,
+        "rmse": 51.61398700034915
+      },
+      "translation_below_05_fraction": 0.28824890717408075,
+      "translation_below_01_fraction": 0.026484957572640782,
+      "rotation_below_1deg_fraction": 0.8302905631267679,
+      "near_stationary_pairs_1um": 0,
+      "baseline_m_quartiles": [
+        0.0241050650435,
+        0.0313119701686,
+        0.0357191513169
+      ],
+      "translation_error_median_low_baseline": 1.0254456427,
+      "translation_error_median_high_baseline": 0.563353102671
+    },
+    "1": {
+      "label": "8-point",
+      "pairs": 3889,
+      "successful": 3889,
+      "failed": 0,
+      "success_rate": 1.0,
+      "mean_matches": 326.94163023913603,
+      "median_inliers": 302.0,
+      "translation_error": {
+        "count": 3889,
+        "mean": 0.647717872431257,
+        "median": 0.516717036166,
+        "p95": 1.599171097837999,
+        "max": 1.99985909279,
+        "rmse": 0.7958253971321534
+      },
+      "rotation_chordal": {
+        "count": 3889,
+        "mean": 0.010955392596430002,
+        "median": 0.00959318677038,
+        "p95": 0.024797386690519986,
+        "max": 0.0725064465603,
+        "rmse": 0.013259717151672835
+      },
+      "rotation_degrees": {
+        "count": 3889,
+        "mean": 0.4438525923263951,
+        "median": 0.388661360975,
+        "p95": 1.0046600035559996,
+        "max": 2.93786498758,
+        "rmse": 0.5372144326647682
+      },
+      "compute_ms": {
+        "count": 3889,
+        "mean": 13.871743074312162,
+        "median": 9.362878,
+        "p95": 37.11911939999999,
+        "max": 640.06429,
+        "rmse": 24.593615236598968
+      },
+      "translation_below_05_fraction": 0.48752892774492157,
+      "translation_below_01_fraction": 0.04859861146824376,
+      "rotation_below_1deg_fraction": 0.9493443044484443,
+      "near_stationary_pairs_1um": 0,
+      "baseline_m_quartiles": [
+        0.0241050650435,
+        0.0313119701686,
+        0.0357191513169
+      ],
+      "translation_error_median_low_baseline": 0.793604049598,
+      "translation_error_median_high_baseline": 0.327098843314
+    },
+    "2": {
+      "label": "2-point (known R)",
+      "pairs": 3889,
+      "successful": 3889,
+      "failed": 0,
+      "success_rate": 1.0,
+      "mean_matches": 326.94163023913603,
+      "median_inliers": 290.0,
+      "translation_error": {
+        "count": 3889,
+        "mean": 0.11631757983212233,
+        "median": 0.0521885970932,
+        "p95": 0.4278862631469994,
+        "max": 1.99487117091,
+        "rmse": 0.24605170134721968
+      },
+      "rotation_chordal": {
+        "count": 3889,
+        "mean": 0.0,
+        "median": 0.0,
+        "p95": 0.0,
+        "max": 0.0,
+        "rmse": 0.0
+      },
+      "rotation_degrees": {
+        "count": 3889,
+        "mean": 1.26440454359028e-07,
+        "median": 0.0,
+        "p95": 1.20741826973e-06,
+        "max": 1.7075472925e-06,
+        "rmse": 3.996166464814219e-07
+      },
+      "compute_ms": {
+        "count": 3889,
+        "mean": 0.6386350470557985,
+        "median": 0.215267,
+        "p95": 0.4563689999999999,
+        "max": 544.681042,
+        "rmse": 10.534472853268147
+      },
+      "translation_below_05_fraction": 0.956029827719208,
+      "translation_below_01_fraction": 0.718436616096683,
+      "rotation_below_1deg_fraction": 1.0,
+      "near_stationary_pairs_1um": 0,
+      "baseline_m_quartiles": [
+        0.0241050650435,
+        0.0313119701686,
+        0.0357191513169
+      ],
+      "translation_error_median_low_baseline": 0.141282239411,
+      "translation_error_median_high_baseline": 0.0276868394809
+    },
+    "3": {
+      "label": "Arun 3D-3D",
+      "pairs": 3889,
+      "successful": 3889,
+      "failed": 0,
+      "success_rate": 1.0,
+      "mean_matches": 326.94163023913603,
+      "median_inliers": 248.0,
+      "translation_error": {
+        "count": 3889,
+        "mean": 0.0037992410802196296,
+        "median": 0.00262137520301,
+        "p95": 0.011674963498959997,
+        "max": 0.0237090417122,
+        "rmse": 0.00516150036153724
+      },
+      "rotation_chordal": {
+        "count": 3889,
+        "mean": 0.0005828816292576154,
+        "median": 0.000504554822499,
+        "p95": 0.00128846970179,
+        "max": 0.00374818853529,
+        "rmse": 0.0006952355605620157
+      },
+      "rotation_degrees": {
+        "count": 3889,
+        "mean": 0.02361500329100897,
+        "median": 0.0204416523206,
+        "p95": 0.05220136508894,
+        "max": 0.151855032687,
+        "rmse": 0.028166937389403353
+      },
+      "compute_ms": {
+        "count": 3889,
+        "mean": 0.5273857032656211,
+        "median": 0.155788,
+        "p95": 0.3240227999999999,
+        "max": 309.262343,
+        "rmse": 8.401607795440055
+      },
+      "translation_below_05_fraction": 1.0,
+      "translation_below_01_fraction": 1.0,
+      "rotation_below_1deg_fraction": 1.0,
+      "near_stationary_pairs_1um": 0,
+      "baseline_m_quartiles": [
+        0.0241050650435,
+        0.0313119701686,
+        0.0357191513169
+      ],
+      "translation_error_median_low_baseline": 0.00218954780348,
+      "translation_error_median_high_baseline": 0.00242214254886
+    }
+  }
+}

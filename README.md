@@ -9,6 +9,7 @@
 | LAB3 三维轨迹跟踪 | [lab3](lab3/) | [实验报告](reports/LAB3_实验报告.pdf) |
 | LAB4 轨迹规划与竞速 | [lab4](lab4/) | [实验报告](reports/LAB4_实验报告.pdf) |
 | LAB5 投影几何与特征跟踪 | [lab5](lab5/) | [实验报告](reports/LAB5_实验报告.pdf) |
+| LAB6 两视图位姿估计 | [lab6](lab6/) | [实验报告](reports/LAB6_实验报告.pdf) |
 
 论文译文放在 [translations](translations/)，飞行视频放在 [videos](videos/)。LAB4 视频为 10 倍速。
 

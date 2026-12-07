@@ -1,0 +1,65 @@
+{
+  "rgb_messages": 3890,
+  "depth_messages": 3890,
+  "synchronized_frames": 3890,
+  "missing_or_unbracketed_stamps": [],
+  "max_rgb_depth_offset_ms": 0.0,
+  "duration_s": 236.950020001,
+  "intrinsics": [
+    [
+      415.69219381653056,
+      0.0,
+      360.0
+    ],
+    [
+      0.0,
+      415.69219381653056,
+      240.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "body_frame": "base_link_gt",
+  "camera_frame": "left_cam",
+  "T_body_camera": [
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      -1.0,
+      0.0,
+      0.0,
+      0.05
+    ],
+    [
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "extrinsic_source": "course_starter_extrinsic",
+  "encodings": [
+    "32FC1",
+    "rgb8"
+  ],
+  "ground_truth_samples": 47400
+}
