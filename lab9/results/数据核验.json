@@ -1,0 +1,27 @@
+{
+  "cam0": {
+    "samples": 3682,
+    "first_ns": 1403636579763555584,
+    "last_ns": 1403636763813555456,
+    "duration_s": 184.049999872
+  },
+  "cam1": {
+    "samples": 3682,
+    "first_ns": 1403636579763555584,
+    "last_ns": 1403636763813555456,
+    "duration_s": 184.049999872
+  },
+  "imu0": {
+    "samples": 36820,
+    "first_ns": 1403636579758555392,
+    "last_ns": 1403636763853555456,
+    "duration_s": 184.095000064
+  },
+  "state_groundtruth_estimate0": {
+    "samples": 36382,
+    "first_ns": 1403636580838555648,
+    "last_ns": 1403636762743555584,
+    "duration_s": 181.90499993600002
+  },
+  "stereo_timestamps_identical": true
+}

@@ -1,0 +1,24 @@
+FROM vnav-base:latest
+ENTRYPOINT []
+RUN git clone --depth 1 --branch 4.2 https://github.com/borglab/gtsam.git && \
+    cmake -S gtsam -B gtsam/build -DCMAKE_BUILD_TYPE=Release \
+      -DGTSAM_BUILD_WITH_MARCH_NATIVE=OFF -DGTSAM_BUILD_TESTS=OFF \
+      -DGTSAM_BUILD_EXAMPLES_ALWAYS=OFF -DGTSAM_BUILD_UNSTABLE=ON \
+      -DGTSAM_POSE3_EXPMAP=ON -DGTSAM_ROT3_EXPMAP=ON \
+      -DGTSAM_TANGENT_PREINTEGRATION=OFF -DGTSAM_USE_SYSTEM_EIGEN=ON && \
+    cmake --build gtsam/build -j1 && cmake --install gtsam/build
+RUN git clone --depth 1 https://github.com/laurentkneip/opengv.git && \
+    sed -i 's/-march=native//g' opengv/CMakeLists.txt && \
+    cmake -S opengv -B opengv/build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF && \
+    cmake --build opengv/build -j1 && cmake --install opengv/build
+RUN git clone --depth 1 https://github.com/dorian3d/DBoW2.git && \
+    cmake -S DBoW2 -B DBoW2/build -DCMAKE_BUILD_TYPE=Release && \
+    cmake --build DBoW2/build -j1 && cmake --install DBoW2/build
+RUN git clone --depth 1 https://github.com/MIT-SPARK/Kimera-RPGO.git && \
+    cmake -S Kimera-RPGO -B Kimera-RPGO/build -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=OFF && \
+    cmake --build Kimera-RPGO/build -j1 && cmake --install Kimera-RPGO/build
+RUN git clone --depth 1 --branch master https://github.com/MIT-SPARK/Kimera-VIO.git && \
+    cmake -S Kimera-VIO -B Kimera-VIO/build -DCMAKE_BUILD_TYPE=Release -DKIMERA_BUILD_TESTS=OFF && \
+    cmake --build Kimera-VIO/build -j1 && cmake --install Kimera-VIO/build
+COPY run_kimera.sh /workspace/run_kimera.sh
+CMD ["bash","/workspace/run_kimera.sh"]

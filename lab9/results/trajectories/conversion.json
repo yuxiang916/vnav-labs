@@ -1,0 +1,32 @@
+{
+  "orbslam": {
+    "source": "LAB9/\u7ed3\u679c/orbslam/CameraTrajectory.txt",
+    "poses": 3552,
+    "timestamp_multiplier": 1e-09,
+    "first_s": 1403636586.2635558,
+    "last_s": 1403636763.8135555,
+    "duration_s": 177.5499997138977,
+    "rejected_invalid_poses": 0,
+    "duplicate_timestamps": 0
+  },
+  "kimera": {
+    "source": "LAB9/\u7ed3\u679c/kimera/traj_vio.csv",
+    "poses": 820,
+    "timestamp_multiplier": 1e-09,
+    "first_s": 1403636579.8135555,
+    "last_s": 1403636763.7135556,
+    "duration_s": 183.90000009536743,
+    "rejected_invalid_poses": 0,
+    "duplicate_timestamps": 0
+  },
+  "groundtruth": {
+    "source": "LAB9/\u8d44\u6599/\u6570\u636e/MH_01_easy/mav0/state_groundtruth_estimate0/data.csv",
+    "poses": 36382,
+    "timestamp_multiplier": 1e-09,
+    "first_s": 1403636580.8385558,
+    "last_s": 1403636762.7435558,
+    "duration_s": 181.90499997138977,
+    "rejected_invalid_poses": 0,
+    "duplicate_timestamps": 0
+  }
+}

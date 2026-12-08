@@ -1,0 +1,14 @@
+FROM vnav-base:latest
+ENTRYPOINT []
+RUN git clone --depth 1 --branch v0.6 https://github.com/stevenlovegrove/Pangolin.git && \
+    cmake -S Pangolin -B Pangolin/build -DCMAKE_BUILD_TYPE=Release -DBUILD_EXAMPLES=OFF && \
+    cmake --build Pangolin/build -j1 && cmake --install Pangolin/build
+RUN git clone --depth 1 https://github.com/UZ-SLAMLab/ORB_SLAM3.git && \
+    sed -i 's/find_package(OpenCV 4.4/find_package(OpenCV 4.2/' ORB_SLAM3/CMakeLists.txt && \
+    sed -E -i 's/make -j[0-9]*/make -j1/g' ORB_SLAM3/build.sh && \
+    sed -i '/Configuring and building ORB_SLAM3/,$ s/make -j1$/make -j1 stereo_inertial_euroc/' ORB_SLAM3/build.sh && \
+    printf '\nset_source_files_properties(src/Optimizer.cc PROPERTIES COMPILE_FLAGS "-O1")\n' >> ORB_SLAM3/CMakeLists.txt && \
+    sed -i 's/bViewer = true/bViewer = false/' ORB_SLAM3/Examples/Stereo-Inertial/stereo_inertial_euroc.cc && \
+    bash -c 'cd ORB_SLAM3 && bash build.sh'
+COPY run_orbslam.sh /workspace/run_orbslam.sh
+CMD ["bash","/workspace/run_orbslam.sh"]

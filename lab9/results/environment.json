@@ -1,0 +1,14 @@
+{
+  "docker_version": "Docker version 26.1.3, build 26.1.3-0ubuntu1~20.04.1",
+  "orbslam_commit": "4452a3c4ab75b1cde34e5505a36ec3f9edcdc4c4",
+  "pangolin_commit": "dd801d244db3a8e27b7fe8020cd751404aa818fd",
+  "kimera_commit": "ce8c59b7b273ab5ac29db7e5572e1623760e19c7",
+  "gtsam_commit": "4f66a491ffc83cf092d0d818b11dc35135521612",
+  "opengv_commit": "91f4b19c73450833a40e463ad3648aae80b3a7f3",
+  "rpgo_commit": "d28b4df0570d642a2bb00e511344ce1110f87519",
+  "orbslam_image": "sha256:74d0da1c482dde5edf1e7c23df225c580f86a0de53c2a7e9bc25dce98940853b",
+  "kimera_image": "sha256:4699ba771fff9275fa199e84f58fae4d31d349e6fee40b5c6af6f66997eb1807",
+  "vm_memory_mb": 4096,
+  "swap_gb": 6,
+  "orb_optimizer_compile_flag": "-O1"
+}
